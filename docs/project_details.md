@@ -14,3 +14,7 @@ This project tracks library books and borrowing records using a simple menu-driv
 - Issue an available book to a student with a due date
 - Return a borrowed book
 - Display all currently issued books
+
+## Implementation Notes – Module 1 (Student 1)
+- Implemented `loadBooks()` and `saveBooks()` using `BufferedReader` and `PrintWriter` to persist data in `books.txt`.
+- Implemented `addBook()`, `displayAllBooks()`, and `updateBookStatus()`.
