@@ -14,3 +14,7 @@ This project tracks library books and borrowing records using a simple menu-driv
 - Issue an available book to a student with a due date
 - Return a borrowed book
 - Display all currently issued books
+
+## Implementation Notes – Module 2 (Student 2)
+- Implemented `issueBook()` with availability check before issuing.
+- Implemented `returnBook()` and `displayIssuedBooks()`.
